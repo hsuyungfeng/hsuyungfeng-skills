@@ -5,3 +5,6 @@ _hsuyungfeng-skills/
 # END SKILLSHARE MANAGED
 
 **/.venv/
+*.env
+__pycache__/
+*.db
